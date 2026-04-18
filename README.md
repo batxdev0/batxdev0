@@ -1,11 +1,10 @@
 
 
 <h1 align="center">Batu</h1>
-<h3 align="center">somewhere in italy</h3>
 
 - 🔭 I’m currently not working!!
 
-- 🌱 currently building AI Agents 
+- 🌱 currently learning ML concepts 
 
 - 👨‍💻  All of my projects are available <a href="https://github.com/batxdev0">@batxdev0</a>
 
