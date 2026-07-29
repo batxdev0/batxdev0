@@ -2,9 +2,9 @@
 
 <h1 align="center">B</h1>
 
-- 🔭 I’m currently not working!!
+- 🔭 I’m currently Training CNC machines with NN
 
-- 🌱 currently learning ML concepts 
+- 🌱 currently building/researching on STAT modeling.
 
 - 👨‍💻  All of my projects are available <a href="https://github.com/batxdev0">@batxdev0</a>
 
