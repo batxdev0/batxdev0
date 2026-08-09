@@ -2,7 +2,7 @@
 
 <h1 align="center">B</h1>
 
-- 🔭 I’m currently Training CNC machines with NN
+- 🔭 I’m currently grinding on internships
 
 - 🌱 currently building/researching on STAT modeling.
 
