@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently grinding on internships
 
-- 🌱 currently building/researching on STAT modeling.
+- 🌱 currently building/researching on applied ML/AI modeling & deployment
 
 - 👨‍💻  All of my projects are available <a href="https://github.com/batxdev0">@batxdev0</a>
 
